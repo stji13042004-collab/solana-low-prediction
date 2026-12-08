@@ -20,6 +20,7 @@ def main() -> None:
     assert 1 <= len(LINE) <= 180
     assert LINE.strip() == LINE
     assert "\n" not in LINE
+    assert LINE.startswith("$57.84")
     os.makedirs("/output", exist_ok=True)
     with open("/output/entry.txt", "w", encoding="utf-8", newline="\n") as f:
         f.write(LINE)
